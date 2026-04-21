@@ -1,0 +1,6 @@
+cd backend
+python api.py
+
+
+cd frontend
+npm run dev
